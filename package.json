@@ -1,0 +1,28 @@
+{
+  "name": "astrology-tarot-platform",
+  "version": "0.1.0",
+  "description": "Rule-based astrology and tarot readings over a web chat and a local WhatsApp simulator, with a small natal chart engine written from scratch.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "tsx --disable-warning=ExperimentalWarning src/server.ts",
+    "dev": "tsx watch --disable-warning=ExperimentalWarning src/server.ts",
+    "seed": "tsx --disable-warning=ExperimentalWarning src/store/seed.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "fastify": "^5.6.0",
+    "tsx": "^4.20.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^7.0.0",
+    "vitest": "^4.0.0"
+  }
+}
